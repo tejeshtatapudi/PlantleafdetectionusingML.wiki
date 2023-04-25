@@ -27,7 +27,7 @@ In 2019, Sharath DM and colleagues developed a wilt disease detection system for
 
 # 4.Proposed System
 We develop a neural network model for image classification. The model will be sent to the Android app to identify the leaf disease in real time with the Android phone camera. The identification and classification process in Fig 1
- 
+![](https://github.com/tejeshtatapudi/PlantleafdetectionusingML/blob/main/wiki_images/f1.png) 
 Fig 1 Block Diagram Of Proposed System
 
 1.	The first step is to gather information. We use extensive Plant Village data. This document was published by crowd AI.
